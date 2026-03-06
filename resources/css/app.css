@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    /* Target the specific class we added to the description div */
+    .rich-text-content ul {
+        list-style-type: disc !important;
+        margin-left: 1.5rem !important;
+        margin-top: 1rem !important;
+        margin-bottom: 1rem !important;
+        display: block !important;
+    }
+
+    .rich-text-content li {
+        display: list-item !important;
+        margin-bottom: 0.5rem !important;
+    }
+}
